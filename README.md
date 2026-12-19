@@ -90,7 +90,7 @@ This online fitness image is included as a README/sample reference. It is not us
 
 ![Sample workout image](docs/sample-workout.jpg)
 
-Image source: [Unsplash](https://unsplash.com/photos/1574680096145-d05b474e2155). The image is provided under the Unsplash License.
+Image source: [Unsplash](https://images.unsplash.com/photo-1574680096145-d05b474e2155). The image is provided under the Unsplash License.
 
 ## Squat thresholds
 
